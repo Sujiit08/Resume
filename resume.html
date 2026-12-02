@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujit Vishwakarma - Resume</title>
+<style>
+  :root {
+    --navy: #0b2545;
+    --ink: #1c2530;
+    --muted: #4a5666;
+    --rule: #c9d3e0;
+    --page-w: 210mm;
+    --page-h: 297mm;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #e9edf3; }
+  body {
+    font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ---------- Toolbar (screen only) ---------- */
+  .toolbar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; justify-content: center; padding: 10px;
+    background: rgba(233,237,243,.95);
+  }
+  .btn {
+    font: 600 14px Inter, Arial, sans-serif;
+    background: var(--navy); color: #fff; border: 0; border-radius: 6px;
+    padding: 10px 20px; cursor: pointer;
+  }
+  .btn:hover { background: #12356a; }
+
+  /* ---------- Page ---------- */
+  .stage { display: flex; justify-content: center; padding: 8px 0 24px; }
+  .scaler { transform-origin: top center; }
+  .page {
+    width: var(--page-w); height: var(--page-h);
+    background: #fff; padding: 14mm 16mm 12mm;
+    box-shadow: 0 4px 24px rgba(11,37,69,.18);
+    overflow: hidden;
+    font-size: 10.3pt; line-height: 1.45;
+  }
+
+  header { border-bottom: 2.5px solid var(--navy); padding-bottom: 8px; }
+  h1 {
+    font-size: 24pt; letter-spacing: 1.5px; color: var(--navy);
+    font-weight: 800; line-height: 1.1;
+  }
+  .title { font-size: 10.5pt; font-weight: 600; color: var(--muted); margin-top: 3px; }
+  .contact {
+    margin-top: 7px; font-size: 9pt; color: var(--ink);
+    display: flex; flex-wrap: wrap; gap: 2px 16px;
+  }
+  .contact span b { color: var(--navy); font-weight: 700; }
+
+  a { color: var(--navy); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  section { margin-top: 14px; }
+  h2 {
+    font-size: 10.5pt; font-weight: 800; letter-spacing: 1.2px;
+    text-transform: uppercase; color: var(--navy);
+    border-bottom: 1px solid var(--rule); padding-bottom: 2px; margin-bottom: 5px;
+  }
+  p { color: var(--ink); }
+
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .item-title { font-weight: 700; color: var(--ink); }
+  .sub { color: var(--muted); }
+  .right { color: var(--muted); font-weight: 600; white-space: nowrap; }
+
+  ul { padding-left: 16px; }
+  li { margin: 1px 0; }
+  li::marker { color: var(--navy); }
+
+  .proj { margin-top: 6px; }
+  .proj:first-of-type { margin-top: 0; }
+  .link { font-size: 9pt; margin-top: 1px; }
+  .link b { color: var(--navy); }
+
+  .kv { display: grid; grid-template-columns: 128px 1fr; gap: 2px 8px; }
+  .kv dt { font-weight: 700; color: var(--navy); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  .decl { margin-top: 10px; border-top: 1px solid var(--rule); padding-top: 6px; font-size: 9pt; color: var(--muted); }
+  .decl .sig { margin-top: 4px; color: var(--ink); font-weight: 700; }
+
+  /* ---------- Print ---------- */
+  @page { size: A4 portrait; margin: 0; }
+  @media print {
+    html, body { background: #fff; }
+    .toolbar { display: none !important; }
+    .stage { padding: 0; display: block; }
+    .scaler { transform: none !important; width: auto !important; height: auto !important; }
+    .page { box-shadow: none; margin: 0; page-break-after: avoid; break-after: avoid; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button class="btn" onclick="window.print()">Download as PDF / Print Resume</button>
+</div>
+
+<div class="stage">
+<div class="scaler" id="scaler">
+<main class="page" id="page">
+
+  <header>
+    <h1>SUJIT VISHWAKARMA</h1>
+    <div class="title">BSc IT Student | Fresher | Internship Seeker</div>
+    <div class="contact">
+      <span><b>Location:</b> Thane, Maharashtra, India</span>
+      <span><b>Mobile:</b> +91 9930964404</span>
+      <span><b>Email:</b> <a href="mailto:kvs.sujit@gmail.com">kvs.sujit@gmail.com</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>Enthusiastic and motivated BSc IT student with a strong interest in technology, web development, and business operations. Possesses basic knowledge of programming and website development, along with practical experience building personal projects. Eager to gain industry experience, learn new skills, work with a professional team, and contribute to organizational growth.</p>
+  </section>
+
+  <section>
+    <h2>Career Objective</h2>
+    <p>To start my professional journey through an internship where I can apply my knowledge, gain practical experience, improve my technical and professional abilities, and contribute positively to a team.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <span class="item-title">Bachelor of Science in Information Technology (BSc IT)</span>
+      <span class="right">Currently Pursuing Second Year (SY BSc IT)</span>
+    </div>
+    <div class="row">
+      <span class="sub">Balasaheb Mhatre College of Science</span>
+      <span class="right">First Semester Result: 76%</span><br>
+      <span class="right">Second Semester Result: 90%</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <dl class="kv">
+      <dt>Web Technologies</dt><dd> Basic HTML, CSS, JavaScript</dd>
+      
+      
+    </dl>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="proj">
+      <div class="item-title">Expense Tracker Web Application</div>
+      <ul>
+        <li>Developed a personal expense tracking web application.</li>
+        <li>Implemented expense management and transaction history.</li>
+        <li>Used React.js and Local Storage.</li>
+        <li>Worked on reporting and CSV export functionality.</li>
+      </ul>
+      <div class="link"><b>Live Project:</b> <a href="https://expense-tracker-sujiit.vercel.app/">https://expense-tracker-sujiit.vercel.app/</a></div>
+    </div>
+
+   
+  </section>
+
+  <section>
+    <h2>Soft Skills</h2>
+    <p>Communication &nbsp;|&nbsp; Teamwork and Collaboration &nbsp;|&nbsp; Problem-Solving &nbsp;|&nbsp; Time Management &nbsp;|&nbsp; Adaptability &nbsp;|&nbsp; Quick Learning &nbsp;|&nbsp; Willingness to Learn</p>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Hindi &nbsp;|&nbsp; Marathi &nbsp;|&nbsp; English</p>
+  </section>
+
+  <div class="decl">
+    <p><b style="color:var(--navy)">Declaration:</b> I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+    <p class="sig">Name: Sujit Vishwakarma</p>
+  </div>
+
+</main>
+</div>
+</div>
+
+<script>
+  // Fit the A4 page to narrow screens (mobile) without changing print output.
+  (function () {
+    var scaler = document.getElementById('scaler');
+    var page = document.getElementById('page');
+    function fit() {
+      var pw = page.offsetWidth, ph = page.offsetHeight;
+      var avail = document.documentElement.clientWidth - 16;
+      var s = Math.min(1, avail / pw);
+      scaler.style.transform = 'scale(' + s + ')';
+      scaler.style.width = pw + 'px';
+      scaler.style.height = ph + 'px';
+      scaler.style.marginBottom = (-(ph * (1 - s))) + 'px';
+      scaler.style.marginRight = (-(pw * (1 - s))) + 'px';
+      scaler.style.transformOrigin = 'top left';
+      scaler.parentElement.style.justifyContent = s < 1 ? 'flex-start' : 'center';
+      scaler.parentElement.style.paddingLeft = s < 1 ? '8px' : '0';
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('beforeprint', function () {
+      scaler.style.transform = 'none'; scaler.style.margin = '0';
+    });
+    window.addEventListener('afterprint', fit);
+    fit();
+  })();
+</script>
+</body>
+</html> 
